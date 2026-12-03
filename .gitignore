@@ -1,0 +1,20 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+
+# Debugging
+core
+core.*
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
